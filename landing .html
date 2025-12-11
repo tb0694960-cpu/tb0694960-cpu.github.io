@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Get Paid for Surveys — Limited Offer</title>
+  <style>
+    /* Simple modern mobile-first styling */
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#16a34a;
+      --accent-2:#06b6d4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.04);
+      --radius:18px;
+      font-family: Inter, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071026 0%, #071a2b 60%);
+      color:#e6eef7;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      display:grid;
+      grid-template-columns:1fr;
+      gap:18px;
+      align-items:start;
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    header{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:white;
+      font-size:18px;
+      box-shadow:0 6px 18px rgba(7,120,93,0.18);
+    }
+    h1{font-size:18px;margin:0}
+    p.lead{margin:0;color:var(--muted);font-size:13px}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+      margin-top:14px;
+    }
+
+    .hero{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      padding:14px;
+      border-radius:14px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.02);
+    }
+
+    .left{
+      flex:1;
+    }
+    .right{
+      width:160px;
+      text-align:center;
+    }
+
+    .price{
+      font-size:20px;
+      font-weight:700;
+      color:var(--accent);
+    }
+    .tag{
+      display:inline-block;
+      font-size:12px;
+      background:var(--glass);
+      padding:6px 8px;
+      border-radius:10px;
+      color:var(--muted);
+      margin-top:6px;
+    }
+
+    .countdown{
+      font-size:28px;
+      font-weight:800;
+      letter-spacing:1px;
+      color:#fff;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:10px 12px;
+      border-radius:12px;
+      display:inline-block;
+      min-width:120px;
+    }
+
+    .cta-row{
+      display:flex;
+      gap:10px;
+      margin-top:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      appearance:none;
+      border:0;
+      padding:12px 16px;
+      border-radius:12px;
+      font-weight:700;
+      cursor:pointer;
+      font-size:14px;
+    }
+    .btn-primary{
+      background: linear-gradient(90deg,var(--accent), #10b981);
+      color:#021012;
+      box-shadow: 0 8px 30px rgba(16,185,129,0.16);
+    }
+    .btn-outline{
+      background:transparent;
+      color:var(--muted);
+      border:1px solid rgba(255,255,255,0.04);
+    }
+
+    .note{
+      font-size:12px;color:var(--muted);
+      margin-top:8px;
+    }
+
+    .features{
+      display:flex;
+      gap:10px;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+    .feat{
+      flex:1 1 140px;
+      background:rgba(255,255,255,0.02);
+      border-radius:10px;
+      padding:10px;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    footer{
+      display:flex;
+      gap:10px;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:12px;
+    }
+
+    /* big screens */
+    @media(min-width:880px){
+      .container{grid-template-columns: 1fr 380px}
+      .grid{grid-column:1/2}
+      .right-panel{grid-column:2/3}
+    }
+
+    .copy-input{
+      display:flex;
+      gap:8px;
+      margin-top:8px;
+      align-items:center;
+    }
+    .copy-input input{
+      flex:1;
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.04);
+      color:var(--muted);
+      padding:10px 12px;
+      border-radius:10px;
+      font-size:13px;
+    }
+
+    .badge{
+      font-size:12px;
+      background:rgba(255,255,255,0.03);
+      padding:6px 8px;border-radius:10px;color:var(--muted);
+    }
+
+    .small{
+      font-size:12px;color:var(--muted)
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left / hero -->
+    <div class="card">
+      <header>
+        <div class="brand">
+          <div class="logo">SURV</div>
+          <div>
+            <h1>Start Taking Surveys — Get Paid</h1>
+            <p class="lead">Exclusive USA mobile offer — limited seats. Fast payout per successful submit.</p>
+          </div>
+        </div>
+        <div class="tag">Mobile • USA Only</div>
+      </header>
+
+      <div class="grid">
+        <div class="hero">
+          <div class="left">
+            <div class="price">$2.73 per valid submit</div>
+            <div class="note">Offer added: Nov 8 • Type: Email / Zip Submit</div>
+
+            <div class="cta-row">
+              <button id="claimBtn" class="btn btn-primary">CLAIM OFFER NOW</button>
+              <button id="openBtn" class="btn btn-outline">Preview Offer</button>
+            </div>
+
+            <div class="features" aria-hidden="true">
+              <div class="feat">✅ Mobile-optimized flow</div>
+              <div class="feat">⏱️ 2 minute countdown — urgency</div>
+              <div class="feat">🔒 Clean tracking: singingfiles.com</div>
+            </div>
+
+            <div class="note small" style="margin-top:12px;">
+              Important: This offer only converts for <strong>United States mobile users</strong>. Share only to US mobile audiences.
+            </div>
+          </div>
+
+          <div class="right">
+            <div style="font-size:12px;color:var(--muted)">Limited Time</div>
+            <div id="countdown" class="countdown">02:00</div>
+            <div style="margin-top:8px" class="small">Hurry — offer link expires soon</div>
+          </div>
+        </div>
+
+        <!-- link copy box -->
+        <div class="card" style="margin-top:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-weight:700">Tracking / Offer Link</div>
+              <div class="small" style="margin-top:6px;color:var(--muted)">Use this exact link for correct tracking.</div>
+            </div>
+            <div class="badge">$2.73</div>
+          </div>
+
+          <div class="copy-input">
+            <input id="offerInput" readonly value="https://singingfiles.com/show.php?l=0&u=2467720&id=73210" />
+            <button id="copyBtn" class="btn btn-outline">Copy</button>
+          </div>
+
+          <div class="note" style="margin-top:10px">
+            Tip: Share to targeted USA mobile placements — SMS blasts, mobile ads, WhatsApp (US audiences), or mobile landing funnels.
+          </div>
+        </div>
+
+        <footer>
+          <div class="small">Net CR varies by source — always test with small traffic first.</div>
+          <div class="small">Tracking domain: singingfiles.com</div>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Right panel: quick preview card -->
+    <div class="card right-panel">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div style="width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700">GIFT</div>
+        <div>
+          <div style="font-weight:800">Start Taking Surveys to Get Rewarded</div>
+          <div class="small" style="margin-top:6px;color:var(--muted)">Email/Zip submit • Mobile • United States</div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <img src="data:image/svg+xml;utf8,
+          <svg xmlns='http://www.w3.org/2000/svg' width='600' height='300'>
+            <rect width='100%' height='100%' fill='%23071326'/>
+            <text x='50%' y='50%' fill='%23ffffff' font-size='20' font-family='Arial' text-anchor='middle' dominant-baseline='middle'>Offer Preview</text>
+          </svg>" alt="preview" style="width:100%;border-radius:10px;margin-top:10px" />
+      </div>
+
+      <div style="margin-top:12px">
+        <div style="font-weight:700">Why this converts</div>
+        <ul style="margin:8px 0 0 16px;color:var(--muted);padding:0">
+          <li>Short form — one email/zip field</li>
+          <li>Clear reward messaging</li>
+          <li>Mobile-first UX</li>
+        </ul>
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:8px;">
+        <button id="claimBtn2" class="btn btn-primary" style="flex:1">Claim Offer</button>
+        <button id="resetBtn" class="btn btn-outline">Reset Timer</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Configuration
+    const OFFER_URL = "https://singingfiles.com/show.php?l=0&u=2467720&id=73210";
+    const START_SECONDS = 120; // 2 minutes
+
+    // DOM
+    const countdownEl = document.getElementById('countdown');
+    const claimBtn = document.getElementById('claimBtn');
+    const claimBtn2 = document.getElementById('claimBtn2');
+    const openBtn = document.getElementById('openBtn');
+    const copyBtn = document.getElementById('copyBtn');
+    const offerInput = document.getElementById('offerInput');
+    const resetBtn = document.getElementById('resetBtn');
+
+    // Countdown logic
+    let remaining = START_SECONDS;
+    let timer = null;
+
+    function formatTime(s){
+      const m = Math.floor(s/60).toString().padStart(2,'0');
+      const sec = (s%60).toString().padStart(2,'0');
+      return `${m}:${sec}`;
+    }
+
+    function tick(){
+      countdownEl.textContent = formatTime(remaining);
+      if (remaining <= 0){
+        clearInterval(timer);
+        countdownEl.textContent = "00:00";
+        // Visual change when expired
+        countdownEl.style.opacity = "0.6";
+      } else {
+        remaining--;
+      }
+    }
+
+    function startTimer(){
+      clearInterval(timer);
+      remaining = START_SECONDS;
+      countdownEl.style.opacity = "1";
+      tick();
+      timer = setInterval(tick, 1000);
+    }
+
+    // Start on load
+    startTimer();
+
+    // CTA behavior
+    function goToOffer(){
+      // Open in new tab/window - user will navigate to the offer URL
+      window.open(OFFER_URL, "_blank");
+    }
+
+    claimBtn.addEventListener('click', ()=> {
+      goToOffer();
+    });
+    claimBtn2.addEventListener('click', ()=> {
+      goToOffer();
+    });
+
+    openBtn.addEventListener('click', ()=> {
+      // Preview in new tab
+      window.open(OFFER_URL + "&preview=1", "_blank");
+    });
+
+    copyBtn.addEventListener('click', ()=> {
+      navigator.clipboard && navigator.clipboard.writeText(offerInput.value).then(()=>{
+        copyBtn.textContent = "Copied";
+        setTimeout(()=>copyBtn.textContent = "Copy",1400);
+      }).catch(()=>{
+        // fallback
+        offerInput.select();
+        try { document.execCommand('copy'); copyBtn.textContent='Copied'; setTimeout(()=>copyBtn.textContent='Copy',1400); } catch(e){}
+      })
+    });
+
+    resetBtn.addEventListener('click', ()=> startTimer());
+
+    // Prevent accidental navigation if countdown still running (optional)
+    window.addEventListener('beforeunload', function (e) {
+      // optionally show a prompt on mobile (most browsers ignore custom text)
+      // e.returnValue = 'Are you sure?';
+    });
+  </script>
+</body>
+</html>
